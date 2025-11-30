@@ -1,0 +1,3 @@
+com\tenshy\transactions\transactions\application\impl\CreateTransactionServiceTest.class
+com\tenshy\transactions\transactions\application\impl\FindTransactionsByClientServiceTest.class
+com\tenshy\transactions\clients\application\impl\GetClientStatementServiceTest.class
